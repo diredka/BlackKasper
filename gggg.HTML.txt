@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сервер White - Black Russia</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet"> <!-- Подключаем шрифт -->
+    <style>
+        body {
+            background: linear-gradient(to bottom, #000000, #222222);
+            font-family: 'Roboto', sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            margin-top: 20px;
+        }
+        .header {
+            position: relative;
+            padding: 20px;
+        }
+        .admin-image {
+            width: 150px; /* Ширина изображения */
+            border-radius: 10px; /* Скругление углов */
+        }
+        .nick {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            background-color: rgba(0, 0, 0, 0.5); /* Прозрачный фон */
+            padding: 8px;
+            border-radius: 10px;
+        }
+        .button {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            font-size: 18px;
+            background: linear-gradient(45deg, rgb(0, 123, 255), rgb(255, 0, 123));
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            animation: pulse 1.5s infinite; /* Анимация */
+            text-decoration: none;
+        }
+        .button:hover {
+            background: linear-gradient(45deg, rgb(255, 0, 123), rgb(0, 123, 255));
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        .footer {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Сервер White - Black Russia</h1>
+        <img class="admin-image" src="URL_ТО_ВАШЕЙ_ИЗОБРАЖЕНИЯ" alt="Администратор Tima_Zhenetl">
+        <div class="nick">Tima_Zhenetl</div>
+    </div>
+
+    <a href="https://vk.ru/blackrussia.white" class="button">Новости</a>
+    <a href="https://vk.ru/zhenetl14" class="button">Контакты</a>
+
+    <div class="footer">
+        <p>Добро пожаловать на сервер White! Здесь вы найдете лучшие игры и админов.</p>
+    </div>
+
+</body>
+</html>
